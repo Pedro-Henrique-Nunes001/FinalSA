@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Defesa Civil - Kit de Sobrevivência</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Defesa Civil</h1>
+</header>
+<main>
+  <section class="hero">
+    <h2>Monte seu Kit de Emergência</h2>
+    <p>Descubra o que você precisa ter em casa para situações de emergência.</p>
+  </section>
+
+  <div class="card">
+    <form id="formKit">
+      <div class="input-group">
+        <label for="numeroPessoas">Número de pessoas na residência:</label>
+        <input type="number" id="numeroPessoas" min="1" required>
+      </div>
+
+      <p class="label-perguntas">Características da família:</p>
+      <div class="checkbox-group">
+        <label><input type="checkbox" id="possuiCriancas"> Possui crianças?</label>
+        <label><input type="checkbox" id="possuiIdosos"> Possui idosos?</label>
+        <label><input type="checkbox" id="possuiAnimais"> Possui animais?</label>
+      </div>
+
+      <button type="submit">Montar meu kit</button>
+    </form>
+  </div>
+
+  <div id="resultadoArea" class="resultado-oculto">
+    <h3>Resultado da Recomendação</h3>
+    <p id="tamanhoKit" class="destaque"></p>
+
+    <h4>Itens Básicos:</h4>
+    <ul id="itensBasicos">
+      <li>Água potável (2 litros por pessoa/dia)</li>
+      <li>Alimentos não perecíveis</li>
+      <li>Lanterna e pilhas extras</li>
+      <li>Kit de primeiros socorros</li>
+      <li>Rádio a pilha e powerbank</li>
+      <li>Documentos importantes em saco plástico</li>
+    </ul>
+
+    <div id="blocoRecomendacoes">
+      <h4>Recomendações Adicionais:</h4>
+      <ul id="listaRecomendacoes"></ul>
+    </div>
+  </div>
+</main>
+<footer>
+  <p>Prevenção e segurança para a sua família.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
